@@ -158,8 +158,18 @@ with ProsodyClient(api_key=os.environ["PROSODY_API_KEY"]) as client:
     )
 ```
 
-The client also exposes `analyze_base64`, `submit_correction`, and
-`submit_session_outcome` for the corresponding authenticated API resources.
+The client (`ProsodyClient` and `AsyncProsodyClient`) also exposes `analyze_url`,
+`analyze_base64`, `ipa`, `list_speakers`, `rename_speaker`, `delete_speaker`,
+`speaker_transcript`, `recall_memory`, `list_connectors`, `submit_correction`,
+`submit_session_outcome`, and `health`.
+
+Additional LangChain tools with sync and native async (`_arun`) support:
+
+- `ProsodyAnalyzeAudioTool` (`prosody_analyze_audio`)
+- `ProsodyIpaTool` (`prosody_ipa`)
+- `ProsodyRecallMemoryTool` (`prosody_recall_memory`)
+- `ProsodyListSpeakersTool` (`prosody_list_speakers`)
+- `ProsodySpeakerTranscriptTool` (`prosody_speaker_transcript`)
 
 ## Development
 
