@@ -1,8 +1,25 @@
 """ProsodyAI integration for LangChain."""
 
-from langchain_prosodyai.client import ProsodyClient
-from langchain_prosodyai.tool import ProsodyAnalyzeAudioTool, ProsodyTool
+from langchain_prosodyai.client import AsyncProsodyClient, ProsodyClient
+from langchain_prosodyai.tool import (
+    ProsodyAnalyzeAudioTool,
+    ProsodyIpaTool,
+    ProsodyListSpeakersTool,
+    ProsodyRecallMemoryTool,
+    ProsodySpeakerTranscriptTool,
+    ProsodyTool,
+)
 
-__version__ = "0.3.0"
+__version__ = "0.4.0"
 
-__all__ = ["ProsodyAnalyzeAudioTool", "ProsodyClient", "ProsodyTool", "__version__"]
+__all__ = [
+    "AsyncProsodyClient",
+    "ProsodyAnalyzeAudioTool",
+    "ProsodyClient",
+    "ProsodyIpaTool",
+    "ProsodyListSpeakersTool",
+    "ProsodyRecallMemoryTool",
+    "ProsodySpeakerTranscriptTool",
+    "ProsodyTool",
+    "__version__",
+]
