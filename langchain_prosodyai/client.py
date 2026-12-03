@@ -56,9 +56,7 @@ def _normalize_outcomes(
         if unknown:
             names = ", ".join(sorted(unknown))
             supported = ", ".join(sorted(_OUTCOME_FIELDS))
-            raise ValueError(
-                f"Unsupported outcome fields: {names}. Supported fields: {supported}"
-            )
+            raise ValueError(f"Unsupported outcome fields: {names}. Supported fields: {supported}")
 
         kpi_id = outcome.get("kpi_id")
         if not isinstance(kpi_id, str) or not kpi_id.strip():
