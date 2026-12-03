@@ -54,6 +54,9 @@ Repository = "https://github.com/ProsodyAI/langchain"
 Issues = "https://github.com/ProsodyAI/langchain/issues"
 "API Reference" = "https://prosodyai.app/docs/reference"
 
+[tool.hatch.metadata]
+core-metadata-version = "2.4"
+
 [tool.hatch.build.targets.wheel]
 packages = ["langchain_prosodyai", "prosodyai_langchain"]
 
