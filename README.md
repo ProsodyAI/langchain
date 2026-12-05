@@ -6,7 +6,7 @@
 
 <h1 align="center">ProsodyAI for LangChain</h1>
 
-<p align="center"><strong>Speech to speech infrastructure.</strong></p>
+<p align="center"><strong>Long-term acoustic memory, diarized speech analysis, and voice tools for LangChain.</strong></p>
 
 <p align="center">
   <a href="https://prosodyai.app">Product</a> ·
